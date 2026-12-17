@@ -1,0 +1,19 @@
+/* include padding and borders inside element width/height */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* full-height clean base layout with readable dark text */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #f4f4f5;
+  color: #111827;
+}
